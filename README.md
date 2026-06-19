@@ -116,7 +116,7 @@ Your CSV needs three columns with these exact headers:
 
 ---
 
-## Running the tests (optional, but a good talking point)
+## Running the tests
 
 The project includes tests that prove the math is correct by feeding the
 pipeline synthetic data built from *known* fold changes and confirming it
@@ -130,7 +130,7 @@ You should see 3 passing tests.
 
 ---
 
-## How it works (the science, for your portfolio)
+## How it works
 
 This implements the **Livak 2^-ddCt method** for relative quantification:
 
@@ -168,7 +168,7 @@ qpcr-analyzer/
 
 ---
 
-## Roadmap (good things to mention in an interview)
+## Roadmap
 
 - Pfaffl method with per-target amplification efficiencies.
 - A second module for **cell viability / IC50 dose-response** (4-parameter
